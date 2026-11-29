@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID Song Quiz",
-    "description":  "Test your knowledge of BAND-MAID songs.",
+    "title":  "BAND-MAID YouTube Quiz",
+    "description":  "Test your knowledge of BAND-MAID on YouTube.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
-                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
-                          "explanation":  "REAL EXISTENCE — Spotify: 2,721,883 | Played Live: 242\nRinne (輪廻, Reincarnation) — Spotify: 2,645,643 | Played Live: 48\nWhat is justice? — Spotify: 2,439,544 | Played Live: 30",
+                          "image":  "https://img.youtube.com/vi/e3Q0GuBX3rk/sddefault.jpg",
+                          "question":  "Which of these BAND-MAID videos had the most views yesterday on YouTube?",
+                          "explanation":  "BAND-MAID with The Warning / SHOW THEM (Official Teaser Video) — Views: 26,402 | Yesterday: 3\nBAND-MAID / Zen (Official Teaser Video)  AKANE Ver.  MAPPAアニメ「全修。」オープニングテーマソング — Views: 43,253 | Yesterday: 2\nBAND-MAID with The Warning / SHOW THEM (Official Teaser Video) AKANE — Views: 21,232 | Yesterday: 2",
                           "choices":  [
                                           {
-                                              "text":  "REAL EXISTENCE",
+                                              "text":  "BAND-MAID with The Warning / SHOW THEM (Official Teaser Video) AKANE"
+                                          },
+                                          {
+                                              "text":  "BAND-MAID / Zen (Official Teaser Video)  AKANE Ver.  MAPPAアニメ「全修。」オープニングテーマソング"
+                                          },
+                                          {
+                                              "text":  "BAND-MAID with The Warning / SHOW THEM (Official Teaser Video)",
                                               "correct":  true
-                                          },
-                                          {
-                                              "text":  "What is justice?"
-                                          },
-                                          {
-                                              "text":  "Rinne (輪廻, Reincarnation)"
                                           }
                                       ]
                       }
