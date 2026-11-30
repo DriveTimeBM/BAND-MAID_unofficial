@@ -1,21 +1,21 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/e3Q0GuBX3rk/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos had the most views yesterday on YouTube?",
-                          "explanation":  "BAND-MAID with The Warning / SHOW THEM (Official Teaser Video) — Views: 26,402 | Yesterday: 3\nBAND-MAID / Zen (Official Teaser Video)  AKANE Ver.  MAPPAアニメ「全修。」オープニングテーマソング — Views: 43,253 | Yesterday: 2\nBAND-MAID with The Warning / SHOW THEM (Official Teaser Video) AKANE — Views: 21,232 | Yesterday: 2",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
+                          "explanation":  "Zen — Spotify: 2,531,832 | Played Live: 33\nYOLO — Spotify: 2,514,957 | Played Live: 95\nsecret MAIKO lips — Spotify: 2,243,054 | Played Live: 2",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID with The Warning / SHOW THEM (Official Teaser Video) AKANE"
+                                              "text":  "YOLO"
                                           },
                                           {
-                                              "text":  "BAND-MAID / Zen (Official Teaser Video)  AKANE Ver.  MAPPAアニメ「全修。」オープニングテーマソング"
+                                              "text":  "secret MAIKO lips"
                                           },
                                           {
-                                              "text":  "BAND-MAID with The Warning / SHOW THEM (Official Teaser Video)",
+                                              "text":  "Zen",
                                               "correct":  true
                                           }
                                       ]
