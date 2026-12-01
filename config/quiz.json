@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID Song Quiz",
-    "description":  "Test your knowledge of BAND-MAID songs.",
+    "title":  "BAND-MAID YouTube Quiz",
+    "description":  "Test your knowledge of BAND-MAID on YouTube.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
-                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
-                          "explanation":  "Zen — Spotify: 2,531,832 | Played Live: 33\nYOLO — Spotify: 2,514,957 | Played Live: 95\nsecret MAIKO lips — Spotify: 2,243,054 | Played Live: 2",
+                          "image":  "https://img.youtube.com/vi/_NTozqcillo/sddefault.jpg",
+                          "question":  "Which of these BAND-MAID videos had the most views yesterday on YouTube?",
+                          "explanation":  "BAND-MAID / Toi et moi (Official Live Video) — Views: 889,832 | Yesterday: 362\nBAND-MAID / endless Story (Official Live Video) — Views: 854,403 | Yesterday: 263\nBAND-MAID / Present Perfect (Official Live Video) — Views: 632,823 | Yesterday: 185",
                           "choices":  [
                                           {
-                                              "text":  "YOLO"
+                                              "text":  "BAND-MAID / Present Perfect (Official Live Video)"
                                           },
                                           {
-                                              "text":  "secret MAIKO lips"
-                                          },
-                                          {
-                                              "text":  "Zen",
+                                              "text":  "BAND-MAID / Toi et moi (Official Live Video)",
                                               "correct":  true
+                                          },
+                                          {
+                                              "text":  "BAND-MAID / endless Story (Official Live Video)"
                                           }
                                       ]
                       }
