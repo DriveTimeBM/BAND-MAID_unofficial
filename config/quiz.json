@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/_NTozqcillo/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos had the most views yesterday on YouTube?",
-                          "explanation":  "BAND-MAID / Toi et moi (Official Live Video) — Views: 889,832 | Yesterday: 362\nBAND-MAID / endless Story (Official Live Video) — Views: 854,403 | Yesterday: 263\nBAND-MAID / Present Perfect (Official Live Video) — Views: 632,823 | Yesterday: 185",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
+                          "explanation":  "Unleash!!!!! — Spotify: 3,713,029 | Played Live: 115\nShow Them — Spotify: 3,099,933 | Played Live: 13\nREAL EXISTENCE — Spotify: 2,725,403 | Played Live: 242",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / Present Perfect (Official Live Video)"
+                                              "text":  "REAL EXISTENCE"
                                           },
                                           {
-                                              "text":  "BAND-MAID / Toi et moi (Official Live Video)",
+                                              "text":  "Unleash!!!!!",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "BAND-MAID / endless Story (Official Live Video)"
+                                              "text":  "Show Them"
                                           }
                                       ]
                       }
