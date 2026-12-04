@@ -1,21 +1,21 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/vvpswsFRawM/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "TAMAYA! — Views: 247,751 | Yesterday: 147\nDays — Views: 244,224 | Yesterday: 260\nCarry on living — Views: 238,927 | Yesterday: 138",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
+                          "explanation":  "After Life — Spotify: 3,304,926 | Played Live: 56\nShow Them — Spotify: 3,099,933 | Played Live: 13\nBubble — Spotify: 2,738,695 | Played Live: 39",
                           "choices":  [
                                           {
-                                              "text":  "Days"
+                                              "text":  "Show Them"
                                           },
                                           {
-                                              "text":  "Carry on living"
+                                              "text":  "Bubble"
                                           },
                                           {
-                                              "text":  "TAMAYA!",
+                                              "text":  "After Life",
                                               "correct":  true
                                           }
                                       ]
