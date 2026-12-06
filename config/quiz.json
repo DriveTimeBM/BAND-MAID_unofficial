@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/uh0JDdCgZcs/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "anemone — Views: 178,776 | Yesterday: 4\nCorallium — Views: 174,202 | Yesterday: 32\nMemorable — Views: 167,672 | Yesterday: 16",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
+                          "explanation":  "What is justice? — Spotify: 2,488,379 | Played Live: 30\nDaydreaming — Spotify: 2,434,895 | Played Live: 145\nNO GOD — Spotify: 2,240,631 | Played Live: 147",
                           "choices":  [
                                           {
-                                              "text":  "Memorable"
+                                              "text":  "NO GOD"
                                           },
                                           {
-                                              "text":  "anemone",
+                                              "text":  "What is justice?",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "Corallium"
+                                              "text":  "Daydreaming"
                                           }
                                       ]
                       }
