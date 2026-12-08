@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/Za1y-RRVd70/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "BAND-MAID / endless Story (Official Live Video) — Views: 856,277 | Yesterday: 269\nBAND-MAID / カタルシス \"Catharsis\"  Acoustic Ver.  (Official Live Video) — Views: 806,086 | Yesterday: 216\nBAND-MAID / NO GOD (Official Live Video) — Views: 668,807 | Yesterday: 155",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
+                          "explanation":  "EverGreen — Spotify: 859,020 | Played Live: 17\nLiberal — Spotify: 1,262,400 | Played Live: 17\nShow Them — Spotify: 3,099,933 | Played Live: 13",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / カタルシス \"Catharsis\"  Acoustic Ver.  (Official Live Video)"
+                                              "text":  "Show Them"
                                           },
                                           {
-                                              "text":  "BAND-MAID / endless Story (Official Live Video)",
+                                              "text":  "Liberal"
+                                          },
+                                          {
+                                              "text":  "EverGreen",
                                               "correct":  true
-                                          },
-                                          {
-                                              "text":  "BAND-MAID / NO GOD (Official Live Video)"
                                           }
                                       ]
                       }
