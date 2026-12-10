@@ -1,21 +1,21 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/X4IQwPJN7E0/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "BAND-MAID / Forbidden tale (Official Teaser Video) KANAMI — Views: 33,111 | Yesterday: 19\nBAND-MAID with The Warning / SHOW THEM (Official Teaser Video) KANAMI — Views: 31,266 | Yesterday: 51\nBAND-MAID / ENERGETIC (Official Teaser Video AKANE ver. 2) — Views: 27,248 | Yesterday: 12",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
+                          "explanation":  "Get to the top — Spotify: 196,622 | Played Live: 18\nLiberal — Spotify: 1,263,424 | Played Live: 17\nPrice of Pride — Spotify: 715,970 | Played Live: 15",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / ENERGETIC (Official Teaser Video AKANE ver. 2)"
+                                              "text":  "Liberal"
                                           },
                                           {
-                                              "text":  "BAND-MAID with The Warning / SHOW THEM (Official Teaser Video) KANAMI"
+                                              "text":  "Price of Pride"
                                           },
                                           {
-                                              "text":  "BAND-MAID / Forbidden tale (Official Teaser Video) KANAMI",
+                                              "text":  "Get to the top",
                                               "correct":  true
                                           }
                                       ]
