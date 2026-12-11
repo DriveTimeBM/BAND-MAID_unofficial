@@ -1,21 +1,21 @@
 ﻿{
-    "title":  "BAND-MAID Song Quiz",
-    "description":  "Test your knowledge of BAND-MAID songs.",
+    "title":  "BAND-MAID YouTube Quiz",
+    "description":  "Test your knowledge of BAND-MAID on YouTube.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
-                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
-                          "explanation":  "Get to the top — Spotify: 196,622 | Played Live: 18\nLiberal — Spotify: 1,263,424 | Played Live: 17\nPrice of Pride — Spotify: 715,970 | Played Live: 15",
+                          "image":  "https://img.youtube.com/vi/lBkdxHmvyAA/sddefault.jpg",
+                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
+                          "explanation":  "BAND-MAID / Ready to Rock (Official Live Video ver. 3 #shorts )  TVアニメ「ロックは淑女の嗜みでして」オープニングテーマソング — Views: 126,639 | Yesterday: 1\nBAND-MAID / Dilly-Dally (Official Live Teaser 1) — Views: 113,032 | Yesterday: 23\nBAND-MAID / Dilly-Dally (Official Live Teaser 2) — Views: 93,076 | Yesterday: 27",
                           "choices":  [
                                           {
-                                              "text":  "Liberal"
+                                              "text":  "BAND-MAID / Dilly-Dally (Official Live Teaser 2)"
                                           },
                                           {
-                                              "text":  "Price of Pride"
+                                              "text":  "BAND-MAID / Dilly-Dally (Official Live Teaser 1)"
                                           },
                                           {
-                                              "text":  "Get to the top",
+                                              "text":  "BAND-MAID / Ready to Rock (Official Live Video ver. 3 #shorts )  TVアニメ「ロックは淑女の嗜みでして」オープニングテーマソング",
                                               "correct":  true
                                           }
                                       ]
