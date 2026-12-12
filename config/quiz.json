@@ -1,21 +1,21 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/lBkdxHmvyAA/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "BAND-MAID / Ready to Rock (Official Live Video ver. 3 #shorts )  TVアニメ「ロックは淑女の嗜みでして」オープニングテーマソング — Views: 126,639 | Yesterday: 1\nBAND-MAID / Dilly-Dally (Official Live Teaser 1) — Views: 113,032 | Yesterday: 23\nBAND-MAID / Dilly-Dally (Official Live Teaser 2) — Views: 93,076 | Yesterday: 27",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
+                          "explanation":  "Knockin\u0027 on your heart — Spotify: 717,239 | Played Live: 55\nToi et moi — Spotify: 272,267 | Played Live: 52\nSAYONAKIDORI (サヨナキドリ) — Spotify: 1,581,852 | Played Live: 50",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / Dilly-Dally (Official Live Teaser 2)"
+                                              "text":  "Toi et moi"
                                           },
                                           {
-                                              "text":  "BAND-MAID / Dilly-Dally (Official Live Teaser 1)"
+                                              "text":  "SAYONAKIDORI (サヨナキドリ)"
                                           },
                                           {
-                                              "text":  "BAND-MAID / Ready to Rock (Official Live Video ver. 3 #shorts )  TVアニメ「ロックは淑女の嗜みでして」オープニングテーマソング",
+                                              "text":  "Knockin\u0027 on your heart",
                                               "correct":  true
                                           }
                                       ]
