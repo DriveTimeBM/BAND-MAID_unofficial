@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID Song Quiz",
-    "description":  "Test your knowledge of BAND-MAID songs.",
+    "title":  "BAND-MAID YouTube Quiz",
+    "description":  "Test your knowledge of BAND-MAID on YouTube.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
-                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
-                          "explanation":  "Knockin\u0027 on your heart — Spotify: 717,239 | Played Live: 55\nToi et moi — Spotify: 272,267 | Played Live: 52\nSAYONAKIDORI (サヨナキドリ) — Spotify: 1,581,852 | Played Live: 50",
+                          "image":  "https://img.youtube.com/vi/1kbZ5NsrdX4/sddefault.jpg",
+                          "question":  "Which of these BAND-MAID videos had the most views yesterday on YouTube?",
+                          "explanation":  "BAND-MAID / What is justice? (Official Teaser Video) TVアニメ「桃源暗鬼」エンディング主題歌 — Views: 99,134 | Yesterday: 8\nBAND-MAID / SPIN (Official Teaser Video ver. 1) — Views: 52,713 | Yesterday: 8\nBAND-MAID / ENERGETIC (Official Teaser Video) — Views: 54,670 | Yesterday: 7",
                           "choices":  [
                                           {
-                                              "text":  "Toi et moi"
+                                              "text":  "BAND-MAID / SPIN (Official Teaser Video ver. 1)"
                                           },
                                           {
-                                              "text":  "SAYONAKIDORI (サヨナキドリ)"
-                                          },
-                                          {
-                                              "text":  "Knockin\u0027 on your heart",
+                                              "text":  "BAND-MAID / What is justice? (Official Teaser Video) TVアニメ「桃源暗鬼」エンディング主題歌",
                                               "correct":  true
+                                          },
+                                          {
+                                              "text":  "BAND-MAID / ENERGETIC (Official Teaser Video)"
                                           }
                                       ]
                       }
