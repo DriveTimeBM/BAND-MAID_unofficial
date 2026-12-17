@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID Song Quiz",
-    "description":  "Test your knowledge of BAND-MAID songs.",
+    "title":  "BAND-MAID YouTube Quiz",
+    "description":  "Test your knowledge of BAND-MAID on YouTube.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
-                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
-                          "explanation":  "HONKAI (本懐) — Spotify: 892,671 | Played Live: 11\nabout Us — Spotify: 1,614,009 | Played Live: 10\nBig Dad — Spotify: 749,768 | Played Live: 10",
+                          "image":  "https://img.youtube.com/vi/yfORoQIqB3E/sddefault.jpg",
+                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
+                          "explanation":  "BAND-MAID / HATE? (Official Live Video) — Views: 1,783,274 | Yesterday: 1,312\nBAND-MAID / Manners, BLACK HOLE (Official Live Video) for J-LOD LIVE2 — Views: 1,625,181 | Yesterday: 236\nBAND-MAID / DICE, Different (Official Live Video) for J-LOD LIVE2 — Views: 1,569,339 | Yesterday: 435",
                           "choices":  [
                                           {
-                                              "text":  "HONKAI (本懐)",
+                                              "text":  "BAND-MAID / Manners, BLACK HOLE (Official Live Video) for J-LOD LIVE2"
+                                          },
+                                          {
+                                              "text":  "BAND-MAID / HATE? (Official Live Video)",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "Big Dad"
-                                          },
-                                          {
-                                              "text":  "about Us"
+                                              "text":  "BAND-MAID / DICE, Different (Official Live Video) for J-LOD LIVE2"
                                           }
                                       ]
                       }
