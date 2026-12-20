@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/SOj3qXBhiP4/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "BAND-MAID / Don\u0027t you tell ME (Official Live Video) — Views: 859,738 | Yesterday: 459\nBAND-MAID / Warning! (Official Live Video) — Views: 842,213 | Yesterday: 98\nBAND-MAID / Present Perfect (Official Live Video) — Views: 636,858 | Yesterday: 308",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
+                          "explanation":  "SPIN — Spotify: 183,677 | Played Live: 12\nDays — Spotify: 178,423 | Played Live: 26\nENTROPY — Spotify: 63,620 | Played Live: 4",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / Warning! (Official Live Video)"
+                                              "text":  "ENTROPY"
                                           },
                                           {
-                                              "text":  "BAND-MAID / Don\u0027t you tell ME (Official Live Video)",
+                                              "text":  "SPIN",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "BAND-MAID / Present Perfect (Official Live Video)"
+                                              "text":  "Days"
                                           }
                                       ]
                       }
