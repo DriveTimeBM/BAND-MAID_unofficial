@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID Song Quiz",
-    "description":  "Test your knowledge of BAND-MAID songs.",
+    "title":  "BAND-MAID YouTube Quiz",
+    "description":  "Test your knowledge of BAND-MAID on YouTube.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
-                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
-                          "explanation":  "SPIN — Spotify: 183,677 | Played Live: 12\nDays — Spotify: 178,423 | Played Live: 26\nENTROPY — Spotify: 63,620 | Played Live: 4",
+                          "image":  "https://img.youtube.com/vi/W6odZxUQ84s/sddefault.jpg",
+                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
+                          "explanation":  "CROSS — Views: 413,643 | Yesterday: 267\nBalance — Views: 404,663 | Yesterday: 164\n輪廻 — Views: 388,792 | Yesterday: 164",
                           "choices":  [
                                           {
-                                              "text":  "ENTROPY"
-                                          },
-                                          {
-                                              "text":  "SPIN",
+                                              "text":  "CROSS",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "Days"
+                                              "text":  "輪廻"
+                                          },
+                                          {
+                                              "text":  "Balance"
                                           }
                                       ]
                       }
