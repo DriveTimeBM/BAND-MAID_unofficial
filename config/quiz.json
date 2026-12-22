@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/W6odZxUQ84s/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "CROSS — Views: 413,643 | Yesterday: 267\nBalance — Views: 404,663 | Yesterday: 164\n輪廻 — Views: 388,792 | Yesterday: 164",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
+                          "explanation":  "Lock and Load — Spotify: 229,145 | Played Live: 31\nGo easy — Spotify: 226,600 | Played Live: 9\nYOLO (instrumental) — Spotify: 189,180 | Played Live: 0",
                           "choices":  [
                                           {
-                                              "text":  "CROSS",
+                                              "text":  "Go easy"
+                                          },
+                                          {
+                                              "text":  "Lock and Load",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "輪廻"
-                                          },
-                                          {
-                                              "text":  "Balance"
+                                              "text":  "YOLO (instrumental)"
                                           }
                                       ]
                       }
