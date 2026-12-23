@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID Song Quiz",
-    "description":  "Test your knowledge of BAND-MAID songs.",
+    "title":  "BAND-MAID YouTube Quiz",
+    "description":  "Test your knowledge of BAND-MAID on YouTube.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
-                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
-                          "explanation":  "Lock and Load — Spotify: 229,145 | Played Live: 31\nGo easy — Spotify: 226,600 | Played Live: 9\nYOLO (instrumental) — Spotify: 189,180 | Played Live: 0",
+                          "image":  "https://img.youtube.com/vi/RTg7anWGRMQ/sddefault.jpg",
+                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
+                          "explanation":  "BAND-MAID / SPIN (Official Teaser Video ver. 2) — Views: 75,557 | Yesterday: 36\nBAND-MAID / Present Perfect (Official Teaser Video) — Views: 64,557 | Yesterday: 2\nBAND-MAID / SPIN (Official Teaser Video ver. 3) — Views: 58,858 | Yesterday: 4",
                           "choices":  [
                                           {
-                                              "text":  "Go easy"
-                                          },
-                                          {
-                                              "text":  "Lock and Load",
+                                              "text":  "BAND-MAID / SPIN (Official Teaser Video ver. 2)",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "YOLO (instrumental)"
+                                              "text":  "BAND-MAID / Present Perfect (Official Teaser Video)"
+                                          },
+                                          {
+                                              "text":  "BAND-MAID / SPIN (Official Teaser Video ver. 3)"
                                           }
                                       ]
                       }
