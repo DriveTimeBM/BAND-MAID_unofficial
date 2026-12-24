@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/RTg7anWGRMQ/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "BAND-MAID / SPIN (Official Teaser Video ver. 2) — Views: 75,557 | Yesterday: 36\nBAND-MAID / Present Perfect (Official Teaser Video) — Views: 64,557 | Yesterday: 2\nBAND-MAID / SPIN (Official Teaser Video ver. 3) — Views: 58,858 | Yesterday: 4",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
+                          "explanation":  "Unfair game — Spotify: 605,145 | Played Live: 50\nRinne (輪廻, Reincarnation) — Spotify: 2,659,165 | Played Live: 48\nBlooming — Spotify: 4,335,739 | Played Live: 44",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / SPIN (Official Teaser Video ver. 2)",
+                                              "text":  "Blooming"
+                                          },
+                                          {
+                                              "text":  "Unfair game",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "BAND-MAID / Present Perfect (Official Teaser Video)"
-                                          },
-                                          {
-                                              "text":  "BAND-MAID / SPIN (Official Teaser Video ver. 3)"
+                                              "text":  "Rinne (輪廻, Reincarnation)"
                                           }
                                       ]
                       }
