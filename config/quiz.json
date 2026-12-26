@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/-ohh7rOS-Z0/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos had the most views yesterday on YouTube?",
-                          "explanation":  "BAND-MAID / ENERGETIC (Official Teaser Video SAIKI ver. 2) — Views: 37,477 | Yesterday: 32\nBAND-MAID / SPIN (Official Teaser Video ver. 2) — Views: 75,603 | Yesterday: 22\nBAND-MAID / SPIN (Official Teaser Video ver. 3) — Views: 58,887 | Yesterday: 16",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
+                          "explanation":  "FREEZER — Spotify: 1,568,544 | Played Live: 39\nSpirit!! — Spotify: 1,307,906 | Played Live: 36\nORDER — Spotify: 853,911 | Played Live: 35",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / ENERGETIC (Official Teaser Video SAIKI ver. 2)",
+                                              "text":  "ORDER"
+                                          },
+                                          {
+                                              "text":  "Spirit!!"
+                                          },
+                                          {
+                                              "text":  "FREEZER",
                                               "correct":  true
-                                          },
-                                          {
-                                              "text":  "BAND-MAID / SPIN (Official Teaser Video ver. 2)"
-                                          },
-                                          {
-                                              "text":  "BAND-MAID / SPIN (Official Teaser Video ver. 3)"
                                           }
                                       ]
                       }

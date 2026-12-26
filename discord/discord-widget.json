@@ -1,7 +1,7 @@
 ﻿{
     "id":  "1404984552161673448",
     "name":  "BAND-MAID Dashboard",
-    "instant_invite":  "https://discord.com/invite/Yk89sncS",
+    "instant_invite":  "https://discord.com/invite/xRSYzwBU",
     "channels":  [
 
                  ],
@@ -11,7 +11,7 @@
                         "username":  "A-a-ron",
                         "discriminator":  "0000",
                         "avatar":  null,
-                        "status":  "idle",
+                        "status":  "online",
                         "avatar_url":  "https://cdn.discordapp.com/widget-avatars/EZ2jdgj1saJ6s1BDZsrYhLttk8s9LA4mTGJTZZI1GJw/4mlh-gA6j3b8WC7ZTcfKRPzv7BmSnpQySEenOVAFvwoaC5Q7P9jOX-5Er-uDsWi-W0Md0HNMrBVqy9O_MdeOwhhMpqAQWNz9vdP8JiKPGaKu86UpB1Rfoy-fAMSP9mWyZe43sm3GkVFzgg"
                     },
                     {
@@ -28,18 +28,29 @@
                         "discriminator":  "0000",
                         "avatar":  null,
                         "status":  "online",
-                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/mm4OPmyN-xQsWeSO__RMBxP1rnnlTiAEQtySNyoCf30/dxkywCay9aCmGI-YElBdx3aFeEWh_p0AkEm1adfA06qbj7_qGw2axBg39_ife-08aw5FqSpKc4W3OwxNYPHtlApk-12ZgiuTLkY9A-Uji0w45_Xnx_jxAtGCj2s5kJJCXCe34EId81mVJQ"
+                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/mm4OPmyN-xQsWeSO__RMBxP1rnnlTiAEQtySNyoCf30/dxkywCay9aCmGI-YElBdx3aFeEWh_p0AkEm1adfA06qbj7_qGw2axBg39_ife-08aw5FqSpKc4W3OwxNYPHtlApk-12ZgiuTLkY9A-Uji0w45_Xnx_jxAtGCj2s5kJJCXCe34EId81mVJQ",
+                        "game":  {
+                                     "name":  "Nandome ka no Hajimemashite"
+                                 }
                     },
                     {
                         "id":  "3",
-                        "username":  "Glenner7",
+                        "username":  "Falagar",
                         "discriminator":  "0000",
                         "avatar":  null,
-                        "status":  "idle",
-                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/F-hqsiAvQdW62gNG2Np0wN2gjuDVjjS5uiYtbPuQRNc/QQBivyn2qBUzjEBbGrzlCxPKLkZQWGXy6J_8lSRUihNcwCL-JszCs4BX0S7KTOKpIZMbSCZFpDWopNhN-DCNPd1HaaSjtGWlGlH6kWUPz1ZikIqQKa3vSDUYL4auKsQl7wmgPbXyuLf_qg"
+                        "status":  "online",
+                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/79xHmF7kRB-ScCSa0PwKNvnYYjNt2g75vjQ6GuENs7g/er9w3eZmKiyrzb5smDucwBrsvfFWiEO6Up3p6lk_DPHkcFNXYqkvuyZJbHYpLHjUhaOTveCxaDSsC9W6cztXi3HD1PnHhpMXw9ySJpq9QEeGS1PZPPb428Dfuh6vf9Fmb8tlymM2jGUJfw"
                     },
                     {
                         "id":  "4",
+                        "username":  "Fenume_076",
+                        "discriminator":  "0000",
+                        "avatar":  null,
+                        "status":  "idle",
+                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/1pElCBU5zOUXo4nSGv-x0CIb5P93Bz9fknNx4sdNV2w/f3GR40Q5kDtsnQNgl4qhagK_BVeTUfYW0waKyJrbkmkpeIWc9SH-mCx8SzjrLv42OwwzT6Q87jtd081xT19-daSh64fx4JeNCf9i8-ZyG8F00vN27hkyTX1qotQ3k33Z1MVanZ2l9WFhEEg"
+                    },
+                    {
+                        "id":  "5",
                         "username":  "h...",
                         "discriminator":  "0000",
                         "avatar":  null,
@@ -47,7 +58,7 @@
                         "avatar_url":  "https://cdn.discordapp.com/widget-avatars/_sjWt_WMP6sy_b1Dwp9fb3Mh6A-V_KX7SiwAgvjDuy0/W28jzpBJ9sPF6jN_2CMuqrEV6giJ2T-gU6Pmlq0njiPQmutkIrqm3oBgPmIDJmEuyY-TVhDXkGA9fJuzUa-2uPvy8oGlSCZ3tDuRMlWzYbdphtmkMYJqytgAaAulQj0rstYC1TueTJQhSoQ"
                     },
                     {
-                        "id":  "5",
+                        "id":  "6",
                         "username":  "KIERAN BUFFER",
                         "discriminator":  "0000",
                         "avatar":  null,
@@ -55,31 +66,15 @@
                         "avatar_url":  "https://cdn.discordapp.com/widget-avatars/oufuacLzG_oDJEtsE1flRwoJTKVzWcpbsTjfgn7W1ig/Kk1LtDosZvICx6l1na1tMT5e1Z_WBXDZkAAsRzw5iruI-dNKqlLcdUXhVoaQfylUF9lkA51uSxebsDysIaM"
                     },
                     {
-                        "id":  "6",
+                        "id":  "7",
                         "username":  "Marshall \"The Bald\" LAU",
                         "discriminator":  "0000",
                         "avatar":  null,
-                        "status":  "idle",
+                        "status":  "online",
                         "avatar_url":  "https://cdn.discordapp.com/widget-avatars/xBO4euP4bYcQsnvqukdNT9nIoTkTyf6qKIet4CWUTe0/wPmVrbividxXMoTYOfGhH8ich4lzkC8XPsatAaISOOZiFRYsm4wIbEPaVuXi-LGMS7uXu3DeenFSQraf4_MA236nQ01c95wqQzGD1LhCTEMA7DfozFEajOUujIz7CibD79dNn12sD6B9FA"
                     },
                     {
-                        "id":  "7",
-                        "username":  "Mear31",
-                        "discriminator":  "0000",
-                        "avatar":  null,
-                        "status":  "online",
-                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/bhc88YJlUxlRAxJiWdWOuunpkeOlVCvivBpo5ejSWoo/1CHNEBXTEe9UN4nBhAsgaSMEuB9lE-kY_pIp2a1Mrq4f9jwAV11x98Z7dARQ0m-tbqpYi6Z1htz5xMkS8-ozvqoi2Ny1fv72yCX2dZYib-xph7Mzaus2KswMn-vmFpU1Pqfi8ZNOSqEhhg"
-                    },
-                    {
                         "id":  "8",
-                        "username":  "NittPicc",
-                        "discriminator":  "0000",
-                        "avatar":  null,
-                        "status":  "dnd",
-                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/avOII9BhWg2dJ2077_wZCJu5iwWo9xz9bR5aMXmvmO4/-BjClGvY9V3TUS1cUEwyzOHT3omNmaSECIx41cfUYNj3DtCKkamrG9fwxmv1Zq7lFHS_vM9zw6Ct152y8sI5vGcs1wlGdAZ4ZggLLvsumnnpndaWCtJkDL_NNKSk5CSfhrb1VrvxXGeVDA"
-                    },
-                    {
-                        "id":  "9",
                         "username":  "Ohrenje",
                         "discriminator":  "0000",
                         "avatar":  null,
@@ -87,12 +82,20 @@
                         "avatar_url":  "https://cdn.discordapp.com/widget-avatars/OZaOCXbb3aHlxRnNzBQlahoTFa1RazrygJdTXUzSrKs/QlPHfKTB3eog17b-MlVFSkZfg0T1s2EngG1mMxdk7BKhH0f7pd4xDO2jN-3p-txsIjRpMhDYBeGkDbN0fcXv-XxOe56tM1qUPmgGRkDgU2npcgwydhl8OsjJNFAB1GphuuefXy_ff2_y6g"
                     },
                     {
-                        "id":  "10",
+                        "id":  "9",
                         "username":  "Oto",
                         "discriminator":  "0000",
                         "avatar":  null,
                         "status":  "online",
                         "avatar_url":  "https://cdn.discordapp.com/widget-avatars/YRNgMfWn-MXhNqIh6DjO-CXeAmby2EKa2qDx96uGR-Q/XNhbGnGjW4Xcv8rMrQSvz6Ee-d7K5GHzJu0_hRay2a33vPKSFoabaPNcRmUIGbFb_cijQTLj21nIgxZ0fE0dyA2_loGmSbj8VyPzfQx0-ICH3WqhnVUf7W_vR1D0UwDX7ILB0NfYlWtQUA"
+                    },
+                    {
+                        "id":  "10",
+                        "username":  "p...",
+                        "discriminator":  "0000",
+                        "avatar":  null,
+                        "status":  "idle",
+                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/s2e3XqMctgfWg87xSdoHPGBMVVZznCtNyYvobsGdBas/iuxKAaTaH3rG5yEf7bDi_mlQ5w0h_SzzQ2IVfd0BiKHkS7tjqhKodQaoK_6vIozskPo0hqU1GqNtuB-su7otD4WD_znQMpj32G1-miuh82nP6Epm5EW2CfB2KU5m6Vrja-yio4uiN0wH1g"
                     },
                     {
                         "id":  "11",
@@ -109,15 +112,7 @@
                         "avatar":  null,
                         "status":  "idle",
                         "avatar_url":  "https://cdn.discordapp.com/widget-avatars/1w6Ef4Z9W199GaJvDlE5SRxoKHbgeHaPIuA2FzPjsgI/JmBwwA_vDcBvVMEVRxlSCfWCo0q8zb_onVQEdT8MtUUj0bFXBLSv3wXBOJ5W8VGFn0XtinvVKAgoxIAUfWfruIMEth3uPs5oVDCjnOw7VoNkM84oHCIY5BKKsWtng1FfbA-Jwoo_Md17ag"
-                    },
-                    {
-                        "id":  "13",
-                        "username":  "Wyno - JM  CM",
-                        "discriminator":  "0000",
-                        "avatar":  null,
-                        "status":  "online",
-                        "avatar_url":  "https://cdn.discordapp.com/widget-avatars/9CchEEsRS6AQa22RBxTyaxWr8RRnGOpGP-KsRlsxbQ8/YHSwRyxklRxpuJvYt61jdhov0AdfrtUA33w4dwyx7hdFJRBbOE9BZOVx83n-eoqlg1xfqYrIpAdScrnY7qBZLDM_A6SZcKGsoMY4ka3kp3m9xloCcXJvWwLXOCPQIaCa9S4rlfKRFnbiTQ"
                     }
                 ],
-    "presence_count":  14
+    "presence_count":  13
 }
