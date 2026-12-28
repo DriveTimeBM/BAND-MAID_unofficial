@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/5kjW4huHKNo/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "Play — Views: 57,458 | Yesterday: 21\nDaydreaming — Views: 49,615 | Yesterday: 17\nglory — Views: 38,758 | Yesterday: 11",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has been played live the most times?",
+                          "explanation":  "Protect You — Spotify: 1,440,377 | Played Live: 39\nFREEZER — Spotify: 1,568,544 | Played Live: 39\nArcadia Girl — Spotify: 994,939 | Played Live: 38",
                           "choices":  [
                                           {
-                                              "text":  "glory"
-                                          },
-                                          {
-                                              "text":  "Daydreaming"
-                                          },
-                                          {
-                                              "text":  "Play",
+                                              "text":  "Protect You",
                                               "correct":  true
+                                          },
+                                          {
+                                              "text":  "Arcadia Girl"
+                                          },
+                                          {
+                                              "text":  "FREEZER"
                                           }
                                       ]
                       }
