@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/5_S4s8jZQ-A/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos had the most views yesterday on YouTube?",
-                          "explanation":  "BAND-MAID / endless Story (Official Music Video) — Views: 2,051,487 | Yesterday: 303\nBAND-MAID / Before Yesterday  (Official Music Video) — Views: 3,508,984 | Yesterday: 235\nBAND-MAID / Memorable (Official Music Video) — Views: 1,011,537 | Yesterday: 115",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
+                          "explanation":  "Bye My Tears — Spotify: 1,249,746 | Played Live: 21\nTake me higher!! — Spotify: 1,146,703 | Played Live: 59\nBefore Yesterday — Spotify: 1,093,389 | Played Live: 38",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / Before Yesterday  (Official Music Video)"
+                                              "text":  "Take me higher!!"
                                           },
                                           {
-                                              "text":  "BAND-MAID / Memorable (Official Music Video)"
-                                          },
-                                          {
-                                              "text":  "BAND-MAID / endless Story (Official Music Video)",
+                                              "text":  "Bye My Tears",
                                               "correct":  true
+                                          },
+                                          {
+                                              "text":  "Before Yesterday"
                                           }
                                       ]
                       }
