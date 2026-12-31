@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID Song Quiz",
-    "description":  "Test your knowledge of BAND-MAID songs.",
+    "title":  "BAND-MAID YouTube Quiz",
+    "description":  "Test your knowledge of BAND-MAID on YouTube.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
-                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
-                          "explanation":  "Bye My Tears — Spotify: 1,249,746 | Played Live: 21\nTake me higher!! — Spotify: 1,146,703 | Played Live: 59\nBefore Yesterday — Spotify: 1,093,389 | Played Live: 38",
+                          "image":  "https://img.youtube.com/vi/2U9AP21jXuk/sddefault.jpg",
+                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
+                          "explanation":  "BAND-MAID / Present Perfect (Official Live Video) — Views: 639,639 | Yesterday: 271\nBAND-MAID / Unleash!!!!! (Official Live Video) — Views: 561,379 | Yesterday: 303\nBAND-MAID / Magie (Official Live Video) — Views: 392,520 | Yesterday: 168",
                           "choices":  [
                                           {
-                                              "text":  "Take me higher!!"
-                                          },
-                                          {
-                                              "text":  "Bye My Tears",
+                                              "text":  "BAND-MAID / Present Perfect (Official Live Video)",
                                               "correct":  true
                                           },
                                           {
-                                              "text":  "Before Yesterday"
+                                              "text":  "BAND-MAID / Magie (Official Live Video)"
+                                          },
+                                          {
+                                              "text":  "BAND-MAID / Unleash!!!!! (Official Live Video)"
                                           }
                                       ]
                       }
