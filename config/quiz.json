@@ -1,22 +1,22 @@
 ﻿{
-    "title":  "BAND-MAID YouTube Quiz",
-    "description":  "Test your knowledge of BAND-MAID on YouTube.",
+    "title":  "BAND-MAID Song Quiz",
+    "description":  "Test your knowledge of BAND-MAID songs.",
     "questions":  [
                       {
                           "id":  1,
-                          "image":  "https://img.youtube.com/vi/lf0mQOiu8J8/sddefault.jpg",
-                          "question":  "Which of these BAND-MAID videos has the most total views on YouTube?",
-                          "explanation":  "BAND-MAID / Shambles (Official Music Video) — Views: 2,282,951 | Yesterday: 377\nBAND-MAIKO / 祇園町 \"Gion-cho\" (Official Music Video) — Views: 2,237,238 | Yesterday: 193\nBAND-MAID / Manners (Official Music Video) — Views: 1,787,610 | Yesterday: 192",
+                          "image":  "https://drivetimebm.github.io/BAND-MAID_gpt/photos/quiz.png",
+                          "question":  "Which of these BAND-MAID songs has the most streams on Spotify?",
+                          "explanation":  "endless Story — Spotify: 1,708,260 | Played Live: 139\nabout Us — Spotify: 1,616,180 | Played Live: 10\nOne and only — Spotify: 1,584,847 | Played Live: 27",
                           "choices":  [
                                           {
-                                              "text":  "BAND-MAID / Shambles (Official Music Video)",
+                                              "text":  "about Us"
+                                          },
+                                          {
+                                              "text":  "One and only"
+                                          },
+                                          {
+                                              "text":  "endless Story",
                                               "correct":  true
-                                          },
-                                          {
-                                              "text":  "BAND-MAID / Manners (Official Music Video)"
-                                          },
-                                          {
-                                              "text":  "BAND-MAIKO / 祇園町 \"Gion-cho\" (Official Music Video)"
                                           }
                                       ]
                       }
